@@ -7,7 +7,7 @@ const products = [
   {
     id: '101',
     name: 'Developer Laptop Pro',
-    category: 'Electronics-gadgets',
+    category: 'GOWRAV Electronics-gadgets',
     price: 80000,
     rating: 4.8,
     badge: 'New-Best Seller',
